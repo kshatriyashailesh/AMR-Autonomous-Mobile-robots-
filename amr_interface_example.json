@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "messageType": "mission.request",
+  "missionId": "DEMO-000001",
+  "sourceStation": "PICK-01",
+  "destinationStation": "DROP-02",
+  "loadId": "TOTE-12345",
+  "requestedAction": "transport",
+  "timestampUtc": "2026-01-01T00:00:00Z",
+  "note": "Illustrative payload only; adapt to the selected FMS API."
+}
